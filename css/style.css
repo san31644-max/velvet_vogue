@@ -1,0 +1,216 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0; padding: 0;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+  position: sticky;
+  top: 0;
+  background: #c62f63;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+nav .logo {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 1.4rem;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+}
+nav .logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+nav ul li a:hover {
+  color: #ffb6c1;
+}
+nav .icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* Hamburger menu icon (hidden on desktop) */
+nav .hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Hero Section with video background */
+.hero {
+  position: relative;
+  height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 1rem;
+  overflow: hidden;
+}
+.hero video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -1;
+  transform: translate(-50%, -50%);
+  filter: brightness(0.5);
+  object-fit: cover;
+}
+.hero .content {
+  max-width: 800px;
+  font-size: 2rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* Features Section */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  padding: 2rem 1.5rem;
+  background: #fdf0f7;
+  text-align: center;
+}
+.feature-item {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem 1rem;
+  box-shadow: 0 2px 8px rgb(198 47 99 / 0.3);
+  font-weight: 600;
+  color: #c62f63;
+  transition: transform 0.3s ease;
+}
+.feature-item:hover {
+  transform: translateY(-6px);
+  cursor: default;
+}
+
+/* Section Titles */
+section h2 {
+  text-align: center;
+  margin: 2rem 0 1rem;
+  font-weight: 700;
+  color: #c62f63;
+  font-size: 1.8rem;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 1.2rem;
+  padding: 0 1.5rem 3rem;
+}
+.product-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(198 47 99 / 0.25);
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+.product-card:hover {
+  box-shadow: 0 5px 15px rgb(198 47 99 / 0.5);
+}
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.product-info {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product-name {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #333;
+  flex-grow: 1;
+}
+.product-price {
+  font-weight: 600;
+  color: #c62f63;
+  font-size: 1.1rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #c62f63;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    z-index: 20;
+  }
+  nav ul.active {
+    display: flex;
+  }
+  nav ul li {
+    text-align: center;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  nav ul li a {
+    font-size: 1.2rem;
+  }
+  nav .hamburger {
+    display: block;
+  }
+  nav .icons {
+    gap: 0.7rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero .content {
+    font-size: 1.3rem;
+  }
+  .features {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+}

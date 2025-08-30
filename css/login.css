@@ -1,0 +1,90 @@
+/* login.css */
+body {
+  background: #fff0f7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  width: 100%;
+  max-width: 380px;
+  padding: 2rem;
+}
+
+.login-form {
+  background: white;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(198, 47, 99, 0.3);
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #c62f63;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+.login-form label {
+  display: block;
+  margin: 1rem 0 0.3rem;
+  color: #c62f63;
+  font-weight: 600;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1.8px solid #c62f63;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+}
+
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus {
+  outline: none;
+  border-color: #a32145;
+}
+
+.login-form button {
+  width: 100%;
+  margin-top: 1.8rem;
+  background-color: #c62f63;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #a32145;
+}
+
+.register-link {
+  margin-top: 1.3rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.register-link a {
+  color: #c62f63;
+  font-weight: 600;
+  text-decoration: none;
+  transition: text-decoration 0.3s ease;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
